@@ -1,0 +1,12 @@
+{
+  "name": "sunrise-lamp-marketing-skills",
+  "version": "1.0.0",
+  "description": "Marketing skills module for Sunrise Lamp App",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test src/**/*.test.js"
+  },
+  "keywords": ["marketing", "sunrise-lamp", "skills"],
+  "license": "MIT"
+}
